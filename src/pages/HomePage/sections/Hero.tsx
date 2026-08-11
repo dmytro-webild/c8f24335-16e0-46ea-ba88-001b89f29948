@@ -20,7 +20,7 @@ const secondaryButton = {
 };
 const floatingCards = [
   {
-    imageSrc: "https://storage.googleapis.com/webild/default/templates/joes-coffee/hero/iced-coffee.webp",
+    imageSrc: "https://storage.googleapis.com/webild/default/templates/joes-coffee/hero/iced-coffee.webp?_wi=1",
     name: "Americano"
   },
   {
