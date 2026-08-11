@@ -10,38 +10,39 @@ export default function Layout() {
     <StyleProvider buttonVariant="default" siteBackground="none" heroBackground="none">
       <SiteBackgroundSlot />
       <NavbarFullscreen
-                logo="Joe's Coffee"
+                logo="Luli Agency"
                 navItems={[
-                  { name: "Menu", href: "#menu" },
-                  { name: "Find Us", href: "#locations" },
+                  { name: "About", href: "#about" },
+                  { name: "Services", href: "#services" },
+                  { name: "Contact", href: "#contact" },
                 ]}
-                ctaButton={{ text: "Order Now", href: "#order" }}
+                ctaButton={{ text: "Book Strategy Call", href: "#contact" }}
               />
       <main className="flex-grow">
         <Outlet />
       </main>
       <FooterBrand
-                brand="Joe's Coffee"
+                brand="Luli Agency"
                 columns={[
                   {
                     items: [
-                      { label: "Menu", href: "#menu" },
-                      { label: "Hot Drinks", href: "#menu" },
-                      { label: "Pastries", href: "#menu" },
-                    ],
-                  },
-                  {
-                    items: [
-                      { label: "Find Us", href: "#locations" },
-                      { label: "Hours", href: "#locations" },
                       { label: "About", href: "#about" },
+                      { label: "Services", href: "#services" },
+                      { label: "Markets", href: "#about" },
                     ],
                   },
                   {
                     items: [
-                      { label: "Contact", href: "#contact" },
-                      { label: "Careers", href: "#careers" },
-                      { label: "Gift Cards", href: "#gift-cards" },
+                      { label: "Web & Shopify", href: "#services" },
+                      { label: "SEO & GEO", href: "#services" },
+                      { label: "Paid Ads", href: "#services" },
+                    ],
+                  },
+                  {
+                    items: [
+                      { label: "Social Media", href: "#services" },
+                      { label: "Email & SMS", href: "#services" },
+                      { label: "Book Call", href: "#contact" },
                     ],
                   },
                 ]}
