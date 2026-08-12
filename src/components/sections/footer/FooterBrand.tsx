@@ -47,7 +47,7 @@ const FooterBrand = ({
           <img
             src="https://storage.googleapis.com/webild/users/user_3HmQiiBYOmIwNee4eI0HuLfddLy/uploaded-1786561057507-ubekvrrq.png"
             alt={brand}
-            className="h-10 md:h-14 w-auto object-contain shrink-0"
+            className="h-15 md:h-21 w-auto object-contain shrink-0"
           />
           <AutoFillText className="font-semibold">{brand}</AutoFillText>
         </div>
