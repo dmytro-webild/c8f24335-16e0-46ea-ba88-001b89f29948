@@ -45,12 +45,13 @@ const NavbarFullscreen = ({ logo, navItems, ctaButton }: NavbarFullscreenProps) 
       <div className="absolute z-10 top-5 left-1/2 -translate-x-1/2 flex items-center justify-between w-content-width pointer-events-auto">
         <a
           href="/"
-          className={cls(
-            "text-xl font-medium transition-colors duration-500",
-            menuOpen ? "text-background" : "text-foreground"
-          )}
+          className="flex items-center gap-3 transition-opacity hover:opacity-90"
         >
-          {logo}
+          <img
+            src="https://storage.googleapis.com/webild/users/user_3HmQiiBYOmIwNee4eI0HuLfddLy/uploaded-1786561057507-ubekvrrq.png"
+            alt={logo}
+            className="h-8 md:h-10 w-auto object-contain"
+          />
         </a>
 
         <div className="flex items-center gap-2 xl:gap-3 2xl:gap-4">
