@@ -27,7 +27,7 @@ export default function FeaturesSection(): React.JSX.Element {
                 bottomItem={{
                   title: "Performance & Lifecycle Marketing",
                   description: "Full-funnel paid media campaigns paired with targeted email & SMS automation designed to retain high-LTV customers across international markets.",
-                  imageSrc: "https://picsum.photos/seed/1327012094/1200/800",
+                  imageSrc: "https://picsum.photos/seed/1327012094/1200/800?_wi=2",
                   primaryButton: { text: "Book Strategy Call", href: "#contact" },
                 }}
               />
