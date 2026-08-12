@@ -50,7 +50,7 @@ const NavbarFullscreen = ({ logo, navItems, ctaButton }: NavbarFullscreenProps) 
           <img
             src="https://storage.googleapis.com/webild/users/user_3HmQiiBYOmIwNee4eI0HuLfddLy/uploaded-1786561057507-ubekvrrq.png"
             alt={logo}
-            className="h-8 md:h-10 w-auto object-contain"
+            className="h-12 md:h-15 w-auto object-contain"
           />
         </a>
 
