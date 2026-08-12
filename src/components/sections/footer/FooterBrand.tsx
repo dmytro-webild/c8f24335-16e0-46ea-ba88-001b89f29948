@@ -44,11 +44,7 @@ const FooterBrand = ({
     >
       <div className="w-content-width mx-auto flex flex-col gap-10 md:gap-20">
         <div className="flex items-center gap-4 md:gap-6">
-          <img
-            src="https://storage.googleapis.com/webild/users/user_3HmQiiBYOmIwNee4eI0HuLfddLy/uploaded-1786561057507-ubekvrrq.png"
-            alt={brand}
-            className="h-15 md:h-21 w-auto object-contain shrink-0"
-          />
+
           <AutoFillText className="font-semibold">{brand}</AutoFillText>
         </div>
 
