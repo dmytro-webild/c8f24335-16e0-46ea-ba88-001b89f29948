@@ -10,7 +10,7 @@ export default function Layout() {
     <StyleProvider buttonVariant="default" siteBackground="none" heroBackground="none">
       <SiteBackgroundSlot />
       <NavbarFullscreen
-                logo="Luli Agency"
+                logo="Luli Marketing"
                 navItems={[
                   { name: "About", href: "#about" },
                   { name: "Services", href: "#services" },
