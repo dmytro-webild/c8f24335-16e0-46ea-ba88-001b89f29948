@@ -43,7 +43,14 @@ const FooterBrand = ({
       className="w-full py-15 mt-20 rounded-t-lg overflow-hidden primary-button text-primary-cta-text"
     >
       <div className="w-content-width mx-auto flex flex-col gap-10 md:gap-20">
-        <AutoFillText className="font-semibold">{brand}</AutoFillText>
+        <div className="flex items-center gap-4 md:gap-6">
+          <img
+            src="https://storage.googleapis.com/webild/users/user_3HmQiiBYOmIwNee4eI0HuLfddLy/uploaded-1786561057507-ubekvrrq.png"
+            alt={brand}
+            className="h-10 md:h-14 w-auto object-contain shrink-0"
+          />
+          <AutoFillText className="font-semibold">{brand}</AutoFillText>
+        </div>
 
         <div
           className={cls(
