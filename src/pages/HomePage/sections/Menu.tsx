@@ -15,7 +15,7 @@ export default function MenuSection(): React.JSX.Element {
                 categories={["Development & SEO", "Paid & Social", "Lifecycle"]}
                 items={[
                   { name: "Web Development & Shopify", category: "Development & SEO", imageSrc: "https://picsum.photos/seed/297471000/1200/800" },
-                  { name: "SEO", category: "Development & SEO", imageSrc: "https://picsum.photos/seed/434896264/1200/800" },
+                  { name: "SEO", category: "Development & SEO", imageSrc: "https://picsum.photos/seed/434896264/1200/800?_wi=2" },
                   { name: "GEO (Generative Engine Optimization)", category: "Development & SEO", imageSrc: "https://picsum.photos/seed/248802108/1200/800" },
                   { name: "Paid Ads", category: "Paid & Social", imageSrc: "https://picsum.photos/seed/645925130/1200/800" },
                   { name: "Social Media Management", category: "Paid & Social", imageSrc: "https://picsum.photos/seed/1190518095/1200/800" },

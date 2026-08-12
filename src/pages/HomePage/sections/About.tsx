@@ -13,8 +13,8 @@ export default function AboutSection(): React.JSX.Element {
                 title="Marketing Without Borders."
                 media={[
                   { imageSrc: "https://picsum.photos/seed/1189561409/1200/800" },
-                  { imageSrc: "https://picsum.photos/seed/434896264/1200/800" },
-                  { imageSrc: "https://picsum.photos/seed/1327012094/1200/800" },
+                  { imageSrc: "https://picsum.photos/seed/434896264/1200/800?_wi=1" },
+                  { imageSrc: "https://picsum.photos/seed/1327012094/1200/800?_wi=1" },
                   { imageSrc: "https://picsum.photos/seed/1542565198/1200/800" },
                   { imageSrc: "https://picsum.photos/seed/727855837/1200/800" },
                   { imageSrc: "https://picsum.photos/seed/761449560/1200/800" },
