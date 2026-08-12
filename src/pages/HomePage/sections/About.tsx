@@ -9,20 +9,20 @@ export default function AboutSection(): React.JSX.Element {
     <div id="about" data-section="about">
               <AboutCursorTrail
                 textAnimation="fade-blur"
-                tag="Move your cursor!"
-                title="What are you in the mood for?"
+                tag="A marketing agency without borders"
+                title="Marketing Without Borders."
                 media={[
-                  { imageSrc: "https://storage.googleapis.com/webild/default/templates/joes-coffee/trail/trail-1.webp" },
-                  { imageSrc: "https://storage.googleapis.com/webild/default/templates/joes-coffee/trail/trail-2.webp?_wi=1" },
-                  { imageSrc: "https://storage.googleapis.com/webild/default/templates/joes-coffee/trail/trail-3.webp?_wi=1" },
-                  { imageSrc: "https://storage.googleapis.com/webild/default/templates/joes-coffee/trail/trail-4.webp" },
-                  { imageSrc: "https://storage.googleapis.com/webild/default/templates/joes-coffee/trail/trail-5.webp" },
-                  { imageSrc: "https://storage.googleapis.com/webild/default/templates/joes-coffee/trail/trail-6.webp?_wi=1" },
-                  { imageSrc: "https://storage.googleapis.com/webild/default/templates/joes-coffee/trail/trail-7.webp?_wi=1" },
-                  { imageSrc: "https://storage.googleapis.com/webild/default/templates/joes-coffee/trail/trail-8.webp" },
+                  { imageSrc: "https://picsum.photos/seed/1189561409/1200/800" },
+                  { imageSrc: "https://picsum.photos/seed/434896264/1200/800" },
+                  { imageSrc: "https://picsum.photos/seed/1327012094/1200/800" },
+                  { imageSrc: "https://picsum.photos/seed/1542565198/1200/800" },
+                  { imageSrc: "https://picsum.photos/seed/727855837/1200/800" },
+                  { imageSrc: "https://picsum.photos/seed/761449560/1200/800" },
+                  { imageSrc: "https://picsum.photos/seed/1666357650/1200/800" },
+                  { imageSrc: "https://picsum.photos/seed/1068827652/1200/800" },
                 ]}
-                primaryButton={{ text: "See the Menu", href: "#menu" }}
-                secondaryButton={{ text: "Find Us", href: "#locations" }}
+                primaryButton={{ text: "Our Services", href: "#menu" }}
+                secondaryButton={{ text: "Book Your Strategy Call Today", href: "#contact" }}
               />
             </div>
   );

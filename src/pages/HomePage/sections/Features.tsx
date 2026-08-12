@@ -9,26 +9,26 @@ export default function FeaturesSection(): React.JSX.Element {
     <div id="features" data-section="features">
               <FeaturesGridSplitLarge
                 textAnimation="fade-blur"
-                tag="Beyond the Cup"
-                title="Host Your Next Event at Joe's"
-                description="From intimate gatherings to full-scale catering, we bring the warmth of Joe's wherever you need it."
+                tag="Global Ecosystem"
+                title="Our Trusted Partners"
+                description="We collaborate with industry-leading platforms and tools to drive measurable growth across markets."
                 topItems={[
                   {
-                    title: "Private Events",
-                    description: "Book our space for birthdays, meetings, or just a good excuse to get together. Great coffee and good vibes included.",
-                    imageSrc: "https://storage.googleapis.com/webild/default/templates/joes-coffee/features/private-events.webp",
+                    title: "E-Commerce & Shopify",
+                    description: "Custom Shopify builds, conversion rate optimization, and headless storefront integrations engineered for high volume.",
+                    imageSrc: "https://picsum.photos/seed/1998077969/1200/800",
                   },
                   {
-                    title: "Catering",
-                    description: "Let us handle the coffee and pastries for your next event. We'll set up, pour, and make sure nobody runs on empty.",
-                    imageSrc: "https://storage.googleapis.com/webild/default/templates/joes-coffee/features/catering.webp",
+                    title: "Search & AI Visibility",
+                    description: "Next-generation SEO and Generative Engine Optimization (GEO) ensuring your brand dominates legacy search engines and AI responses.",
+                    imageSrc: "https://picsum.photos/seed/1326637834/1200/800",
                   },
                 ]}
                 bottomItem={{
-                  title: "Custom Menus",
-                  description: "Work with our team to build a tailored menu for your event — from espresso bars to pastry platters, we've got you covered.",
-                  imageSrc: "https://storage.googleapis.com/webild/default/templates/joes-coffee/features/custom-menus.webp",
-                  primaryButton: { text: "Get in Touch", href: "#contact" },
+                  title: "Performance & Lifecycle Marketing",
+                  description: "Full-funnel paid media campaigns paired with targeted email & SMS automation designed to retain high-LTV customers across international markets.",
+                  imageSrc: "https://picsum.photos/seed/1327012094/1200/800",
+                  primaryButton: { text: "Book Strategy Call", href: "#contact" },
                 }}
               />
             </div>
