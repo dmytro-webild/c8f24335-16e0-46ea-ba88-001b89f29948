@@ -11,21 +11,21 @@ import AutoFillText from "@/components/ui/AutoFillText";
 import ScrollReveal from "@/components/ui/ScrollReveal";
 
 const primaryButton = {
-  text: "Order Now",
-  href: "#order"
+  text: "Book Your Strategy Call Today",
+  href: "#contact"
 };
 const secondaryButton = {
-  text: "View Menu",
+  text: "Our Services",
   href: "#menu"
 };
 const floatingCards = [
   {
-    imageSrc: "https://storage.googleapis.com/webild/default/templates/joes-coffee/hero/iced-coffee.webp?_wi=1",
-    name: "Americano"
+    imageSrc: "https://picsum.photos/seed/374450362/1200/800",
+    name: "Global Growth"
   },
   {
-    imageSrc: "https://storage.googleapis.com/webild/default/templates/joes-coffee/hero/latte.webp",
-    name: "Latte"
+    imageSrc: "https://picsum.photos/seed/2136358720/1200/800",
+    name: "Digital Ads"
   }
 ];
 
@@ -87,10 +87,10 @@ const HeroInline = () => {
 
       <div className="flex flex-col gap-10 md:gap-12 w-content-width mx-auto">
         <div className="flex flex-col items-end gap-5">
-          <AutoFillText className="w-full font-semibold" paddingY="">{"Joe's Coffee"}</AutoFillText>
+          <AutoFillText className="w-full font-semibold" paddingY="">{"Marketing Without Borders"}</AutoFillText>
 
           <TextAnimation
-            text={"Handcrafted espresso drinks and freshly baked pastries in a warm, welcoming atmosphere. From our first roast to your morning cup, every sip tells a story."}
+            text={"Luli is an international growth agency for ambitious brands — websites and Shopify stores, search and AI visibility, performance ads, social, email & SMS — across the USA, Türkiye, Saudi Arabia, UAE and Jordan."}
             variant={"fade-blur"}
             gradientText={false}
             tag="p"
@@ -104,7 +104,7 @@ const HeroInline = () => {
         </div>
 
         <ScrollReveal variant="slide-up" delay={0.2} className="w-full p-2 xl:p-3 2xl:p-4 card rounded overflow-hidden">
-          <ImageOrVideo videoSrc={"https://storage.googleapis.com/webild/default/templates/joes-coffee/hero/hero.mp4"} className="aspect-4/5 md:aspect-video" />
+          <ImageOrVideo imageSrc={"https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=80"} className="aspect-4/5 md:aspect-video" />
         </ScrollReveal>
       </div>
     </section>
